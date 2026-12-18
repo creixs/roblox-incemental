@@ -1,0 +1,4 @@
+# Tool-Versionen für Rokit (https://github.com/rojo-rbx/rokit)
+# Mit "rokit install" werden diese Tools installiert.
+[tools]
+rojo = "rojo-rbx/rojo@7.8.0"

@@ -1,0 +1,14 @@
+# Roblox-Dateien, die Rojo lokal baut
+*.rbxl
+*.rbxlx
+*.rbxl.lock
+*.rbxlx.lock
+*.rbxm
+*.rbxmx
+
+# Betriebssystem / Editor
+.DS_Store
+Thumbs.db
+.vscode/*
+!.vscode/extensions.json
+sourcemap.json
